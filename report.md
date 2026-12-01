@@ -1,8 +1,8 @@
 # 📊 Automated Bitcoin Report
 
-Last Updated: 2026-11-30 06:27:14.620981 UTC
+Last Updated: 2026-12-01 01:10:42.250682 UTC
 
-### 💰 Current BTC Price (USD): $60039.535
+### 💰 Current BTC Price (USD): $59392.025
 
 ---
 Generated automatically using GitHub Actions.
